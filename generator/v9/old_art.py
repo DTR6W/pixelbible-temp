@@ -143,7 +143,7 @@ def pose(p, k, side):
     if p == "laugh": return {"la": (20, -130), "ra": (20, -130)}, {"hop": abs(s(k * 9)) * 1.5}
     if p == "shout": return {"ra": (135 + 10 * s(k * 6), -15), "la": (20, 10)}, {}
     if p == "eat": return {"ra": (20, -150)}, {}
-    if p == "bow": e = min(1.0, k / 0.8); return {"la": (20, 30), "ra": (20, 30)}, {"rot": 18 * e * side, "sq": 1 - 0.05 * e}
+    if p == "bow": e = min(1.0, k / 0.8); return {"la": (20, 30), "ra": (20, 30)}, {"rot": 10 * e * side, "sq": 1 - 0.06 * e}
     if p == "kneel": return {"la": (10, -150), "ra": (10, -150)}, {"sq": 0.78, "rot": 6 * side}
     if p == "flee": return {"la": (150, -20), "ra": (150, -20)}, {}
     if p in ("cross_arms", "cross"): return {"la": (92, 0), "ra": (92, 0)}, {}

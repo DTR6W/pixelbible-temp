@@ -485,3 +485,406 @@ S("esauhug", "Genesis 33", "Forgive", "Forgiveness can heal what years of anger 
  sc(("THEY", "WEPT"), "golden", ["Fisherman 60 t0:hug", "Shepherd 105 f t0:hug"],
     "But Esau threw his arms around him, and they both cried. Jacob said: | God had changed both of their hearts.", [("Shepherd", "Seeing your face is like seeing the face of God.")], props=TENTS, cam="pull", kw=["CRIED"]),
 ])
+
+# ============================ WEEK DEC 14-19 ============================
+S("shepherds", "Luke 2", "Glory", "The good news came first to ordinary people. It's for you too. If you believe it,", [
+ sc(("THE SKY", "EXPLODED WITH ANGELS"), "night", ["Shepherd 50 t0:cower", "Angel 120 f y236 t0:raise", "sheep 150"],
+    "Poor shepherds were watching their sheep at night, when the sky suddenly filled with angels.", props=[("tree", 165)], cam="snap", kw=["ANGELS"], flash=[0.2]),
+ sc(("DO NOT", "BE AFRAID"), "night", ["Angel 90 y236 t0:raise", "Shepherd 40 t0:shield_eyes"],
+    "The angel said:", [("Angel", "Do not be afraid. Today a Savior has been born to you. He is Christ the Lord.")], cam="push", kw=["SAVIOR"]),
+ sc(("GLORY", "TO GOD!"), "night", ["Angel 50 y236 t0:praise", "Angel 130 f y236 t0:praise", "Shepherd 90 t0:kneel"],
+    "Then a whole army of angels appeared, singing:", [("Angel", "Glory to God in the highest, and peace on earth!")], cam="push2", kw=["GLORY", "PEACE"], flash=[0.4]),
+ sc(("THEY", "RAN TO SEE HIM"), "night", ["Shepherd 60 t0:kneel", "Mary 120 f t0:kneel"],
+    "The shepherds ran to Bethlehem, and found baby Jesus, lying in a manger, just like the angel said.", props=TOWN, cam="pull", kw=["JESUS"]),
+], mood="hope")
+S("wordflesh", "John 1", "Jesus", "God didn't stay far away. He came close, to you. If you believe it,", [
+ sc(("GOD BECAME", "A BABY"), "night", ["Mary 90 t0:carry"],
+    "The God who made the stars became a tiny baby, who needed his mother to hold him.", props=TOWN, cam="snap", kw=["BABY"]),
+ sc(("IN THE", "BEGINNING"), "dawn", ["Elder 90 t0:point_up"],
+    "John wrote:", [("Elder", "In the beginning was the Word, and the Word was with God, and the Word was God.")], cam="push", kw=["WORD", "GOD"]),
+ sc(("HE MOVED", "INTO OUR WORLD"), "golden", ["Jesus 90 t0:welcome", "Boy 40 t0:look_up", "Woman 145 f t0:look_up"],
+    "Then he wrote the most amazing sentence:", [("Elder", "The Word became flesh, and lived among us.")], props=TOWN, cam="push2", kw=["FLESH"]),
+ sc(("FULL OF", "GRACE AND TRUTH"), "golden", ["Jesus 90 t0:raise", "Woman 40 t0:pray", "Fisherman 145 f t0:pray"],
+    "That's Christmas. God came close enough to touch, full of grace and truth.", props=TOWN, cam="pull", kw=["GRACE", "TRUTH"]),
+], mood="hope")
+S("lamb", "John 1", "Lamb", "Jesus is the Lamb who takes away your sin. If you believe it,", [
+ sc(("LOOK!", "THE LAMB OF GOD!"), "day", ["Fisherman 50 t0:point", "Jesus 140 f t0:walk"],
+    "John the Baptist suddenly pointed at a man walking by, and shouted:", [("Fisherman", "Look! The Lamb of God, who takes away the sin of the world!")], props=[("palm", 20)], cam="snap", kw=["LAMB"]),
+ sc(("WHY A", "LAMB?"), "dusk", ["Priest 90 t0:hands", "sheep 140"],
+    "For centuries, people brought lambs to the temple, to be sacrificed for their sins.", props=[("altar", 40)], cam="push", kw=["SINS"]),
+ sc(("THE LAST", "SACRIFICE"), "storm", ["Mary 50 t0:hide_face", "John 140 f t0:look_up"],
+    "But Jesus would be the final lamb. He would die once, for everyone.", props=[("cross", 95)], cam="push2", kw=["EVERYONE"]),
+ sc(("THEY", "FOLLOWED HIM"), "golden", ["Jesus 60 t0:welcome", "Peter 120 f t0:walk", "John 150 f t0:walk"],
+    "Two of John's disciples heard it, and they started following Jesus that same day.", props=[("palm", 20)], cam="pull", kw=["FOLLOWING"]),
+])
+S("increase", "John 3", "Jesus", "It's not about being famous. It's about Jesus. If you agree,", [
+ sc(("EVERYONE IS", "LEAVING YOU!"), "day", ["Fisherman 120 f t0:look_up", "John 40 t0:point", "Peter 80 t0:talk"],
+    "John the Baptist's followers were upset. They told him:", [("Peter", "Teacher, everyone is going to Jesus now, instead of you!")], props=[("palm", 160)], cam="snap", kw=["EVERYONE"]),
+ sc(("HE WAS", "FAMOUS"), "day", ["Fisherman 90 t0:raise", "Woman 40 t0:cheer", "Boy 145 f t0:cheer"],
+    "John had been the most famous preacher in Israel. Crowds came from everywhere to hear him.", props=[("palm", 20)], cam="push", kw=["FAMOUS"]),
+ sc(("HE MUST", "BECOME GREATER"), "golden", ["Fisherman 90 t0:point_up"],
+    "But John wasn't jealous at all. He said:", [("Fisherman", "He must become greater, and I must become less.")], props=[("palm", 20)], cam="push2", kw=["GREATER"]),
+ sc(("HIS JOY", "WAS FULL"), "golden", ["Fisherman 60 t0:praise", "Jesus 130 f t0:welcome"],
+    "He said he was like the best friend at a wedding, just happy to see the groom. His joy was complete.", props=[("palm", 20)], cam="pull", kw=["JOY"]),
+])
+S("lostcoin", "Luke 15", "Found", "You are worth searching for. Heaven celebrates over you. If you believe it,", [
+ sc(("SHE TORE THE", "HOUSE APART"), "house", ["Woman 90 t0:dig"],
+    "A woman turned her whole house upside down, searching every corner, for one little coin.", cam="snap", kw=["ONE"]),
+ sc(("1 OF", "10 COINS"), "house", ["Woman 90 t0:hide_face"],
+    "She had ten silver coins, and one was missing. To her, it was precious.", cam="push", kw=["PRECIOUS"]),
+ sc(("I FOUND", "IT!"), "house", ["Woman 60 t0:raise", "Girl 120 f t0:cheer", "Woman 150 f t0:cheer"],
+    "When she found it, she called all her friends:", [("Woman", "Celebrate with me! I found my lost coin!")], cam="push2", kw=["FOUND"]),
+ sc(("HEAVEN", "CELEBRATES"), "golden", ["Jesus 90 t0:point_up", "Fisherman 40 t0:look_up"],
+    "Jesus said: in the same way, the angels of God celebrate over one person who comes back to him.", props=OLIVE, cam="pull", kw=["CELEBRATE"]),
+], mood="hope")
+S("midnight", "Luke 11", "Ask", "Keep asking, keep seeking, keep knocking. God will answer. If you believe it,", [
+ sc(("KNOCKING", "AT MIDNIGHT"), "night", ["Fisherman 60 t0:strike"],
+    "A man was banging on his friend's door in the middle of the night.", props=TOWN, cam="snap", kw=["MIDNIGHT"], quake=(0.3, 1.0)),
+ sc(("LEND ME", "3 LOAVES!"), "night", ["Fisherman 70 t0:shout"],
+    "He shouted:", [("Fisherman", "Friend, lend me three loaves of bread! A guest just arrived, and I have nothing!")], props=TOWN, cam="push", kw=["BREAD"]),
+ sc(("GO AWAY,", "I'M SLEEPING!"), "house", ["Elder 90 t0:cross_arms"],
+    "His friend yelled back:", [("Elder", "Don't bother me! The door is locked, and my kids are asleep!")], cam="push2", kw=["LOCKED"]),
+ sc(("ASK, SEEK,", "KNOCK"), "golden", ["Jesus 90 t0:point_up", "Peter 40 t0:look_up", "John 145 f t0:look_up"],
+    "But because he kept knocking, his friend got up. Jesus said: ask, and it will be given. Seek, and you will find.", props=OLIVE, cam="pull", kw=["ASK", "SEEK"]),
+])
+S("saltlight", "Matthew 5", "Light", "You are the light of the world. Let it shine. If you will,", [
+ sc(("YOU ARE THE", "LIGHT OF THE WORLD"), "night", ["Jesus 90 t0:point", "Fisherman 40 t0:look_up", "Woman 145 f t0:look_up"],
+    "Jesus looked at a crowd of poor fishermen and farmers, and said something huge:", [("Jesus", "You are the light of the world.")], props=TOWN, cam="snap", kw=["LIGHT"]),
+ sc(("THE SALT", "OF THE EARTH"), "day", ["Jesus 90 t0:hands"],
+    "He also said:", [("Jesus", "You are the salt of the earth.")], props=[("tree", 160)], cam="push", kw=["SALT"]),
+ sc(("DON'T HIDE", "YOUR LIGHT"), "night", ["Jesus 90 t0:raise"],
+    "Nobody lights a lamp and hides it under a bowl. You put it on a stand, so it lights the whole house.", props=TOWN, cam="push2", kw=["HIDES"]),
+ sc(("LET IT", "SHINE"), "golden", ["Jesus 90 t0:welcome", "Boy 40 t0:cheer", "Woman 145 f t0:cheer"],
+    "So let your light shine, so people see your good works, and praise your Father in heaven.", props=[("tree", 160)], cam="pull", kw=["SHINE"]),
+])
+S("plank", "Matthew 7", "Humble", "Fix your own heart first, then help others gently. If you will,", [
+ sc(("A LOG IN", "HIS EYE?!"), "day", ["Jesus 90 t0:point", "Pharisee 40 t0:point"],
+    "Jesus described a man with a huge log stuck in his own eye, trying to help someone else.", props=TOWN, cam="snap", kw=["LOG"]),
+ sc(("LET ME HELP", "YOU, BROTHER"), "day", ["Pharisee 60 t0:point", "Fisherman 130 f t0:hide_face"],
+    "The man says to his friend:", [("Pharisee", "Hold still, there's a tiny speck in your eye.")], props=TOWN, cam="push", kw=["SPECK"]),
+ sc(("YOU", "HYPOCRITE!"), "day", ["Jesus 90 t0:point"],
+    "Jesus said:", [("Jesus", "First take the log out of your own eye. Then you will see clearly.")], props=TOWN, cam="push2", kw=["FIRST"]),
+ sc(("DO NOT", "JUDGE"), "golden", ["Jesus 90 t0:welcome", "Woman 40 t0:pray", "Fisherman 145 f t0:pray"],
+    "Do not judge others, he said, because the way you judge them is the way you will be judged.", props=OLIVE, cam="pull", kw=["JUDGE"]),
+])
+S("vine", "John 15", "Remain", "Stay connected to Jesus, and your life will bear fruit. If you will,", [
+ sc(("A BRANCH", "CUT OFF"), "golden", ["Jesus 90 t0:offer"],
+    "Jesus held up a broken branch from a grapevine. It was already dying.", props=OLIVE, cam="snap", kw=["DYING"]),
+ sc(("I AM", "THE VINE"), "golden", ["Jesus 90 t0:point_up", "Peter 40 t0:look_up", "John 145 f t0:look_up"],
+    "He said:", [("Jesus", "I am the vine, you are the branches.")], props=OLIVE, cam="push", kw=["VINE"]),
+ sc(("APART FROM ME,", "NOTHING"), "golden", ["Jesus 90 t0:hands"],
+    "", [("Jesus", "If you remain in me, you will bear much fruit. Apart from me, you can do nothing.")], props=OLIVE, cam="push2", kw=["NOTHING"]),
+ sc(("STAY", "CONNECTED"), "golden", ["Jesus 90 t0:welcome", "Peter 40 t0:pray", "John 145 f t0:pray"],
+    "A branch doesn't try hard to grow grapes. It just stays connected. That's how we live with Jesus.", props=OLIVE, cam="pull", kw=["CONNECTED"]),
+])
+S("goodshepherd", "John 10", "Shepherd", "Jesus knows your name, and he would give his life for you. If you believe it,", [
+ sc(("THE WOLF", "IS COMING!"), "dusk", ["Shepherd 60 t0:strike", "sheep 130"],
+    "A wolf ran toward the sheep. The hired worker ran away. But one man stood his ground.", props=[("tree", 160)], cam="snap", kw=["WOLF"], quake=(0.3, 1.0)),
+ sc(("I AM THE", "GOOD SHEPHERD"), "golden", ["Jesus 90 t0:welcome", "sheep 140"],
+    "Jesus said:", [("Jesus", "I am the good shepherd. The good shepherd lays down his life for the sheep.")], props=[("tree", 160)], cam="push", kw=["SHEPHERD"]),
+ sc(("HE CALLS", "THEM BY NAME"), "golden", ["Jesus 70 t0:point", "sheep 130"],
+    "", [("Jesus", "My sheep know my voice. I know them, and they follow me.")], props=[("tree", 160)], cam="push2", kw=["VOICE"]),
+ sc(("NO ONE CAN", "TAKE THEM"), "golden", ["Jesus 90 t0:hug", "sheep 140"],
+    "And no one, he promised, can snatch them out of my hand.", props=[("tree", 160)], cam="pull", kw=["NO"]),
+], mood="hope")
+S("foxes", "Luke 9", "Follow", "Following Jesus costs something, and he's worth it all. If you'll follow,", [
+ sc(("I'LL FOLLOW YOU", "ANYWHERE!"), "day", ["Fisherman 60 t0:raise", "Jesus 130 f t0:idle"],
+    "A man ran up to Jesus, excited, and said:", [("Fisherman", "I will follow you wherever you go!")], props=TOWN, cam="snap", kw=["WHEREVER"]),
+ sc(("NO PLACE", "TO SLEEP"), "dusk", ["Jesus 90 t0:talk"],
+    "Jesus answered:", [("Jesus", "Foxes have holes, and birds have nests, but I have no place to lay my head.")], cam="push", kw=["NO"]),
+ sc(("NOT", "RIGHT NOW..."), "day", ["Boy 120 f t0:talk", "Jesus 60 t0:welcome"],
+    "Another man said: Lord, first let me go home and say goodbye. Jesus told him:", [("Jesus", "No one who looks back is fit for the kingdom of God.")], props=TOWN, cam="push2", kw=["BACK"]),
+ sc(("ALL", "IN"), "golden", ["Jesus 90 t0:welcome", "Peter 40 t0:walk", "John 145 f t0:walk"],
+    "Jesus doesn't want half your heart. He wants all of it, because he gave all of his.", props=OLIVE, cam="pull", kw=["ALL"]),
+])
+S("sift", "Luke 22", "Prayer", "Jesus prays for you when you're weak. If you believe it,", [
+ sc(("SATAN ASKED", "FOR PETER"), "house", ["Jesus 70 t0:talk", "Peter 130 f t0:look_up"],
+    "At the last supper, Jesus looked at Peter, and said something terrifying:", [("Jesus", "Simon, Satan has asked to sift you like wheat.")], props=[("table", 100)], cam="snap", kw=["SATAN"]),
+ sc(("BUT I", "PRAYED FOR YOU"), "house", ["Jesus 90 t0:pray"],
+    "Then he said:", [("Jesus", "But I have prayed for you, that your faith will not fail.")], props=[("table", 100)], cam="push", kw=["PRAYED"]),
+ sc(("I'LL NEVER", "FALL!"), "house", ["Peter 90 t0:shout"],
+    "Peter said:", [("Peter", "Lord, I'm ready to go to prison and to die with you!")], props=[("table", 100)], cam="push2", kw=["DIE"]),
+ sc(("WHEN YOU", "COME BACK"), "golden", ["Jesus 60 t0:welcome", "Peter 120 f t0:kneel"],
+    "Jesus knew Peter would fall that night. But he also said: when you come back, strengthen your brothers. And he did.", props=OLIVE, cam="pull", kw=["BACK"]),
+])
+S("fellback", "John 18", "I Am", "Jesus wasn't captured. He gave himself, for you. If you believe it,", [
+ sc(("SOLDIERS", "FELL DOWN!"), "night", ["Soldier 60 t0:cower", "Soldier 120 t0:cower", "Jesus 155 f t0:idle"],
+    "A whole squad of armed soldiers came to arrest Jesus, and fell flat on the ground.", props=OLIVE, cam="snap", kw=["SOLDIERS"], quake=(0.8, 1.6), flash=[0.8]),
+ sc(("WHO ARE YOU", "LOOKING FOR?"), "night", ["Jesus 60 t0:idle", "Soldier 130 f t0:point", "Villain 160 f t0:idle"],
+    "Judas led them to the garden, with torches and weapons. Jesus stepped forward and asked:", [("Jesus", "Who are you looking for?")], props=OLIVE, cam="push", kw=["TORCHES"]),
+ sc(("I AM", "HE"), "night", ["Jesus 70 t0:raise", "Soldier 140 f t0:cower"],
+    "They said: Jesus of Nazareth. He answered:", [("Jesus", "I am he.")], props=OLIVE, cam="push2", kw=["HE"], flash=[0.2], quake=(0.3, 1.0)),
+ sc(("HE WENT", "WILLINGLY"), "night", ["Jesus 90 t0:hands", "Soldier 140 f t0:idle"],
+    "At his words, they fell back. He could have walked away. Instead, he let them take him, to save us.", props=OLIVE, cam="pull", kw=["SAVE"]),
+], mood="tense")
+S("herodmock", "Luke 23", "Silent", "Jesus stayed silent so he could save you. If you're thankful,", [
+ sc(("DO A", "MAGIC TRICK!"), "palace", ["King 120 f t0:laugh", "Jesus 60 t0:idle"],
+    "King Herod was excited to finally meet Jesus. He wanted to see a miracle, like a magic show.", props=PAL, cam="snap", kw=["MIRACLE"]),
+ sc(("HE SAID", "NOTHING"), "palace", ["King 120 f t0:shout", "Jesus 60 t0:idle"],
+    "Herod asked him question after question. But Jesus didn't say a single word.", props=PAL, cam="push", kw=["SINGLE"]),
+ sc(("THEY", "MOCKED HIM"), "palace", ["Soldier 40 t0:laugh", "Jesus 90 t0:idle", "King 145 f t0:laugh"],
+    "So Herod and his soldiers laughed at him, put a fancy robe on him, and mocked him:", [("King", "Look at the king!")], props=PAL, cam="push2", kw=["MOCKED"]),
+ sc(("LIKE A LAMB", "IN SILENCE"), "palace", ["Jesus 90 t0:idle"],
+    "Isaiah wrote it centuries before: like a lamb, he did not open his mouth. He stayed silent, for us.", props=PAL, cam="pull", kw=["SILENT"]),
+], mood="tense")
+S("finished", "John 19", "Finished", "Jesus paid it all. Nothing is left for you to pay. If you believe it,", [
+ sc(("IT IS", "FINISHED"), "storm", ["Mary 50 t0:hide_face", "John 140 f t0:look_up"],
+    "Jesus' last words on the cross were just three words:", [("Jesus", "It is finished.")], props=[("cross", 95)], cam="snap", kw=["FINISHED"], quake=(1.5, 2.5)),
+ sc(("PAID", "IN FULL"), "day", ["Pharisee 90 t0:offer"],
+    "In Greek it was one word, tetelestai. It was written on receipts, and it meant: paid in full.", props=TOWN, cam="push", kw=["PAID"]),
+ sc(("NOT", "I AM FINISHED"), "storm", ["Soldier 60 t0:look_up", "Woman 130 f t0:kneel"],
+    "Jesus didn't say: I am finished. He said: it is finished. The debt of our sin was paid.", props=[("cross", 95)], cam="push2", kw=["DEBT"]),
+ sc(("NOTHING", "LEFT TO PAY"), "golden", ["Woman 60 t0:praise", "Fisherman 120 f t0:praise"],
+    "You can't add anything to it. You can only receive it.", props=TOWN, cam="pull", kw=["RECEIVE"]),
+], mood="hope")
+S("gocommission", "Matthew 28", "Go", "Jesus is with you always, to the very end. If you believe it,", [
+ sc(("HIS LAST", "COMMAND"), "golden", ["Jesus 90 t0:point", "Peter 40 t0:look_up", "John 145 f t0:look_up"],
+    "Before Jesus went back to heaven, he gave his followers one last mission.", props=OLIVE, cam="snap", kw=["MISSION"]),
+ sc(("SOME", "DOUBTED"), "golden", ["Peter 60 t0:kneel", "John 120 f t0:hide_face"],
+    "They saw him on the mountain and worshiped him, but some of them still doubted.", props=OLIVE, cam="push", kw=["DOUBTED"]),
+ sc(("GO TO ALL", "NATIONS"), "golden", ["Jesus 90 t0:raise"],
+    "Jesus said:", [("Jesus", "Go and make disciples of all nations, baptizing them, and teaching them.")], props=OLIVE, cam="push2", kw=["NATIONS"]),
+ sc(("I AM WITH", "YOU ALWAYS"), "golden", ["Jesus 90 t0:welcome", "Peter 40 t0:pray", "John 145 f t0:pray"],
+    "Then he made a promise:", [("Jesus", "And surely I am with you always, to the very end of the age.")], props=OLIVE, cam="pull", kw=["ALWAYS"]),
+], mood="hope")
+S("door", "Revelation 3", "Open", "Jesus is knocking. Open the door. If you will,", [
+ sc(("SOMEONE IS", "KNOCKING"), "night", ["Jesus 90 t0:strike"],
+    "Someone is standing outside a door, knocking, and waiting.", props=TOWN, cam="snap", kw=["KNOCKING"]),
+ sc(("I STAND", "AT THE DOOR"), "night", ["Jesus 90 t0:talk"],
+    "Jesus said:", [("Jesus", "Here I am! I stand at the door and knock.")], props=TOWN, cam="push", kw=["DOOR"]),
+ sc(("NO HANDLE", "OUTSIDE"), "house", ["Woman 90 t0:look_up"],
+    "Jesus is gentle. He never breaks the door down, and he never forces his way into your life. He waits for you to open it.", cam="push2", kw=["OPEN"]),
+ sc(("I WILL", "COME IN"), "house", ["Jesus 60 t0:welcome", "Woman 120 f t0:eat"],
+    "", [("Jesus", "If anyone hears my voice and opens the door, I will come in, and eat with them.")], props=[("table", 120)], cam="pull", kw=["COME"]),
+], mood="hope")
+S("cannotstop", "Acts 4", "Bold", "Ordinary people with Jesus can change the world. If you believe it,", [
+ sc(("STOP TALKING", "ABOUT JESUS!"), "temple", ["Priest 120 f t0:point", "Peter 50 t0:idle", "John 85 t0:idle"],
+    "The most powerful leaders in Jerusalem ordered two fishermen:", [("Priest", "Never speak or teach in the name of Jesus again!")], props=TEMPLE, cam="snap", kw=["NEVER"]),
+ sc(("UNEDUCATED", "FISHERMEN"), "temple", ["Pharisee 90 t0:talk"],
+    "They were amazed at how bold Peter and John were. They were ordinary men, and they realized: these men had been with Jesus.", props=TEMPLE, cam="push", kw=["JESUS"]),
+ sc(("WE CANNOT", "STOP"), "temple", ["Peter 60 t0:point_up", "John 120 f t0:raise"],
+    "Peter answered:", [("Peter", "We cannot stop speaking about what we have seen and heard!")], props=TEMPLE, cam="push2", kw=["CANNOT"]),
+ sc(("THE PLACE", "SHOOK"), "house", ["Peter 60 t0:pray", "John 120 f t0:pray", "Woman 155 f t0:pray"],
+    "Then they prayed for courage, and the whole place shook. And they spoke boldly.", cam="pull", kw=["SHOOK"], quake=(0.5, 1.5)),
+])
+S("lydia", "Acts 16", "Open", "God opens hearts. Ask him to open yours. If you will,", [
+ sc(("A RICH WOMAN", "BY THE RIVER"), "shore", ["Queen 90 t0:pray"],
+    "A rich businesswoman who sold expensive purple cloth was praying by the river, outside the city.", props=[("tree", 160)], cam="snap", kw=["PURPLE"]),
+ sc(("PAUL", "SAT DOWN"), "shore", ["Paul 60 t0:talk", "Queen 130 f t0:look_up"],
+    "Paul and his friends came and sat with the women there, and told them about Jesus.", props=[("tree", 160)], cam="push", kw=["JESUS"]),
+ sc(("GOD OPENED", "HER HEART"), "shore", ["Queen 90 t0:raise"],
+    "The Bible says: the Lord opened her heart. She believed, and was baptized, with her whole family.", props=[("tree", 160)], cam="push2", kw=["HEART"], flash=[0.4]),
+ sc(("COME", "STAY WITH ME"), "house", ["Queen 60 t0:welcome", "Paul 130 f t0:bow"],
+    "Then she said:", [("Queen", "If you believe I'm faithful to the Lord, come and stay at my house.")], cam="pull", kw=["HOUSE"]),
+])
+S("agabus", "Acts 21", "Ready", "Love for Jesus is stronger than fear. If yours is,", [
+ sc(("HE TIED", "HIMSELF UP"), "house", ["Elder 90 t0:hands"],
+    "A prophet took Paul's belt, and tied up his own hands and feet with it.", cam="snap", kw=["BELT"]),
+ sc(("THIS WILL", "HAPPEN TO PAUL"), "house", ["Elder 70 t0:point", "Paul 140 f t0:idle"],
+    "Then he said:", [("Elder", "The owner of this belt will be tied up like this in Jerusalem.")], cam="push", kw=["JERUSALEM"]),
+ sc(("PLEASE", "DON'T GO!"), "house", ["Woman 40 t0:hide_face", "Peter 85 t0:hands", "Paul 130 f t0:idle"],
+    "Everyone begged Paul with tears not to go. But Paul said:", [("Paul", "Why are you breaking my heart? I am ready to die for the name of Jesus.")], cam="push2", kw=["READY"]),
+ sc(("THE LORD'S", "WILL BE DONE"), "golden", ["Paul 90 t0:walk w140@0-3", "Woman 40 t0:pray"],
+    "So they stopped, and said: the Lord's will be done.", props=TOWN, cam="pull", kw=["WILL"]),
+])
+S("angelstorm", "Acts 27", "Courage", "God keeps his promises in the middle of your storm. If you believe it,", [
+ sc(("14 DAYS", "IN A STORM"), "storm", ["Fisherman 60 t0:cower", "Soldier 120 f t0:cower"],
+    "For fourteen days the ship was smashed by a storm. No sun, no stars. Everyone gave up hope.", props=[("boat", 90)], cam="snap", kw=["FOURTEEN"], quake=(0.2, 2.5)),
+ sc(("AN ANGEL", "AT NIGHT"), "night", ["Paul 70 t0:kneel", "Angel 130 f y236 t0:raise"],
+    "Then an angel stood by Paul in the night, and said:", [("Angel", "Do not be afraid, Paul. God has given you the lives of everyone sailing with you.")], cam="push", kw=["ANGEL"], flash=[0.4]),
+ sc(("KEEP UP", "YOUR COURAGE!"), "storm", ["Paul 90 t0:raise", "Soldier 40 t0:look_up"],
+    "Paul stood up and shouted:", [("Paul", "Keep up your courage! I have faith in God!")], props=[("boat", 140)], cam="push2", kw=["COURAGE"]),
+ sc(("ALL 276", "SURVIVED"), "shore", ["Paul 60 t0:praise", "Fisherman 120 f t0:cheer"],
+    "The ship broke apart, but all two hundred seventy six people made it safely to land.", cam="pull", kw=["SAFELY"]),
+], mood="hope")
+S("love13", "1 Corinthians 13", "Love", "Love like God loves you. If you will,", [
+ sc(("WITHOUT LOVE", "IT'S NOTHING"), "prison", ["Paul 90 t0:talk"],
+    "Paul wrote: if I could speak every language, and had faith to move mountains, but had no love, I would be nothing.", cam="snap", kw=["NOTHING"]),
+ sc(("LOVE IS", "PATIENT"), "golden", ["Woman 60 t0:hug", "Girl 105 f t0:hug"],
+    "Then he wrote:", [("Paul", "Love is patient, love is kind. It does not envy, it does not boast.")], props=TOWN, cam="push", kw=["PATIENT", "KIND"]),
+ sc(("IT NEVER", "GIVES UP"), "golden", ["Elder 60 t0:hug", "Boy 105 f t0:hug"],
+    "", [("Paul", "Love always protects, always trusts, always hopes. Love never fails.")], props=TOWN, cam="push2", kw=["NEVER"]),
+ sc(("THE", "GREATEST"), "golden", ["Jesus 90 t0:welcome", "Woman 40 t0:pray", "Boy 145 f t0:pray"],
+    "Faith, hope, and love. But the greatest of these is love.", props=OLIVE, cam="pull", kw=["GREATEST"]),
+], mood="hope")
+S("separate", "Romans 8", "Loved", "Nothing can separate you from God's love. If you believe it,", [
+ sc(("NOTHING", "CAN STOP IT"), "storm", ["Paul 90 t0:raise"],
+    "Paul wrote the most powerful promise in the Bible about God's love.", cam="snap", kw=["LOVE"]),
+ sc(("TROUBLE?", "DANGER?"), "prison", ["Paul 90 t0:hands"],
+    "He asked:", [("Paul", "Who can separate us from the love of Christ? Trouble? Hunger? Danger?")], cam="push", kw=["SEPARATE"]),
+ sc(("NOT EVEN", "DEATH"), "night", ["Paul 90 t0:point_up"],
+    "", [("Paul", "Neither death nor life, nor angels nor demons, nor anything in all creation.")], cam="push2", kw=["DEATH"]),
+ sc(("NOTHING.", "EVER."), "golden", ["Paul 60 t0:praise", "Woman 120 f t0:praise"],
+    "Nothing can separate us from the love of God that is in Christ Jesus our Lord.", props=TOWN, cam="pull", kw=["NOTHING"]),
+], mood="hope")
+# ---- Old Testament
+S("bargain", "Genesis 18", "Pray", "God loves it when you pray for others. If you will,", [
+ sc(("HE BARGAINED", "WITH GOD"), "dusk", ["Elder 90 t0:hands"],
+    "Abraham did something bold. He started bargaining with God to save a city.", props=TENTS, cam="snap", kw=["BOLD"]),
+ sc(("WHAT IF", "50?"), "dusk", ["Elder 90 t0:talk"],
+    "God was going to judge Sodom. Abraham asked:", [("Elder", "What if there are fifty good people there? Will you destroy it?")], props=TENTS, cam="push", kw=["FIFTY"]),
+ sc(("45? 30?", "20? 10?"), "dusk", ["Elder 90 t0:kneel"],
+    "God said: for fifty, I will spare it. Abraham kept going: forty five, thirty, twenty, ten.", props=TENTS, cam="push2", kw=["TEN"]),
+ sc(("FOR 10", "I WILL SPARE IT"), "night", ["Elder 90 t0:look_up"],
+    "And God answered:", [("God", "For the sake of ten, I will not destroy it.")], props=TENTS, cam="pull", kw=["SPARE"], flash=[0.3]),
+])
+S("sarahlaugh", "Genesis 18", "Laugh", "Nothing is too hard for God. If you believe it,", [
+ sc(("SHE LAUGHED", "AT GOD"), "day", ["Woman 90 t0:laugh"],
+    "A ninety year old woman was hiding in a tent, and laughed at what God had just said.", props=TENTS, cam="snap", kw=["NINETY"]),
+ sc(("A BABY", "NEXT YEAR"), "day", ["Angel 60 y236 t0:point", "Elder 130 f t0:look_up"],
+    "Three visitors came to Abraham, and one of them said:", [("Angel", "This time next year, your wife Sarah will have a son.")], props=TENTS, cam="push", kw=["SON"]),
+ sc(("IS ANYTHING", "TOO HARD?"), "day", ["Angel 90 y236 t0:raise"],
+    "Sarah thought: I'm too old! But the Lord said:", [("God", "Why did Sarah laugh? Is anything too hard for the Lord?")], props=TENTS, cam="push2", kw=["HARD"]),
+ sc(("THEY NAMED", "HIM LAUGHTER"), "golden", ["Woman 60 t0:carry", "Elder 120 f t0:praise"],
+    "A year later, Sarah held her baby boy. They named him Isaac, which means laughter.", props=TENTS, cam="pull", kw=["LAUGHTER"]),
+], mood="hope")
+S("stars", "Genesis 15", "Trust", "God's promises are bigger than the stars. If you trust him,", [
+ sc(("COUNT THE", "STARS"), "night", ["Elder 90 t0:look_up"],
+    "God took an old man outside at night, and told him to count the stars.", props=TENTS, cam="snap", kw=["STARS"]),
+ sc(("I HAVE", "NO CHILDREN"), "night", ["Elder 90 t0:hands"],
+    "Abraham was sad. He said:", [("Elder", "Lord, what can you give me? I have no children.")], props=TENTS, cam="push", kw=["CHILDREN"]),
+ sc(("SO SHALL", "YOUR CHILDREN BE"), "night", ["Elder 90 t0:raise"],
+    "God said:", [("God", "Look at the sky. Count the stars if you can. That's how many your children will be.")], props=TENTS, cam="push2", kw=["COUNT"], flash=[0.5]),
+ sc(("HE", "BELIEVED"), "night", ["Elder 90 t0:pray"],
+    "Abraham believed God, and God counted it as righteousness.", props=TENTS, cam="pull", kw=["BELIEVED"]),
+], mood="hope")
+S("jethro", "Exodus 18", "Help", "You don't have to carry everything alone. If you need help, ask for it,", [
+ sc(("MOSES WAS", "BURNING OUT"), "desert", ["Moses 90 t0:hide_face"],
+    "From morning until night, Moses sat judging every problem of over a million people, by himself.", props=TENTS, cam="snap", kw=["MILLION"]),
+ sc(("THIS IS", "NOT GOOD"), "desert", ["Elder 120 f t0:point", "Moses 60 t0:look_up"],
+    "His father in law Jethro watched, and said:", [("Elder", "What you are doing is not good. You will wear yourself out.")], props=TENTS, cam="push", kw=["GOOD"]),
+ sc(("SHARE", "THE LOAD"), "desert", ["Elder 90 t0:talk"],
+    "", [("Elder", "Choose faithful men to help you. They will carry the load with you.")], props=TENTS, cam="push2", kw=["HELP"]),
+ sc(("MOSES", "LISTENED"), "golden", ["Moses 60 t0:welcome", "Shepherd 110 f t0:bow", "Fisherman 150 f t0:bow"],
+    "Moses was humble enough to listen. He chose leaders, and everyone was helped.", props=TENTS, cam="pull", kw=["LISTEN"]),
+])
+S("daughters", "Numbers 27", "Brave", "God hears the people others ignore. If you believe it,", [
+ sc(("5 SISTERS", "STOOD UP"), "desert", ["Girl 40 t0:idle", "Woman 90 t0:raise", "Girl 140 t0:idle"],
+    "Five sisters walked up in front of Moses and the whole nation. Women never did that.", props=TENTS, cam="snap", kw=["FIVE"]),
+ sc(("OUR FATHER", "HAD NO SONS"), "desert", ["Woman 70 t0:talk", "Moses 140 f t0:idle"],
+    "They said:", [("Woman", "Our father died with no sons. Why should his name disappear? Give us land too!")], props=TENTS, cam="push", kw=["LAND"]),
+ sc(("MOSES", "ASKED GOD"), "night", ["Moses 90 t0:kneel"],
+    "Moses didn't know the answer, so he brought their case to the Lord.", props=TENTS, cam="push2", kw=["LORD"]),
+ sc(("THEY", "ARE RIGHT"), "golden", ["Woman 60 t0:cheer", "Girl 110 f t0:cheer", "Girl 150 f t0:cheer"],
+    "And God said:", [("God", "What the daughters of Zelophehad say is right.")], props=TENTS, cam="pull", kw=["RIGHT"], flash=[0.3]),
+], mood="hope")
+S("myhouse", "Joshua 24", "Serve", "Make your choice today. If you'll serve the Lord,", [
+ sc(("CHOOSE", "TODAY"), "golden", ["Elder 90 t0:point"],
+    "Joshua was now a very old man. He had led Israel into the promised land, and won every battle. Now he gathered the whole nation for one final challenge.", props=TOWN, cam="snap", kw=["FINAL"]),
+ sc(("WHO WILL", "YOU SERVE?"), "golden", ["Elder 90 t0:talk", "Fisherman 40 t0:look_up", "Woman 145 f t0:look_up"],
+    "He said:", [("Elder", "Choose for yourselves this day whom you will serve.")], props=TOWN, cam="push", kw=["CHOOSE"]),
+ sc(("AS FOR", "ME..."), "golden", ["Elder 90 t0:raise"],
+    "Then he said the words that people still put on their walls:", [("Elder", "But as for me and my house, we will serve the Lord.")], props=TOWN, cam="push2", kw=["HOUSE"]),
+ sc(("WE WILL", "TOO!"), "golden", ["Fisherman 50 t0:cheer", "Woman 100 t0:cheer", "Boy 145 f t0:cheer"],
+    "And all the people shouted:", [("Crowd", "We will serve the Lord!")], props=TOWN, cam="pull", kw=["SERVE"]),
+], mood="hope")
+S("fleece", "Judges 6", "Patient", "God is patient with your doubts. If you're thankful for that,", [
+ sc(("A WET", "WOOL FLEECE"), "dawn", ["Soldier 90 t0:offer"],
+    "A scared man squeezed a whole bowl of water out of a piece of wool, while the ground around it was dry.", cam="snap", kw=["WATER"]),
+ sc(("SHOW ME", "A SIGN"), "night", ["Soldier 90 t0:look_up"],
+    "Gideon was afraid to lead the army. He asked God:", [("Soldier", "If you will save Israel through me, make this wool wet, and the ground dry.")], cam="push", kw=["SIGN"]),
+ sc(("ONE", "MORE TIME"), "night", ["Soldier 90 t0:kneel"],
+    "God did it. But Gideon asked again:", [("Soldier", "Don't be angry with me. This time, let the wool be dry and the ground wet.")], cam="push2", kw=["AGAIN"]),
+ sc(("GOD", "DID IT AGAIN"), "dawn", ["Soldier 90 t0:praise"],
+    "And God did that too. He was patient with Gideon's fear.", cam="pull", kw=["PATIENT"], flash=[0.4]),
+])
+S("abigail", "1 Samuel 25", "Peace", "One wise, kind word can stop a disaster. If you'll be a peacemaker,", [
+ sc(("400 MEN", "READY TO KILL"), "dusk", ["David 70 t0:strike", "Soldier 130 t0:strike"],
+    "David and four hundred men grabbed their swords, ready to wipe out a whole household.", cam="snap", kw=["FOUR", "HUNDRED"], quake=(0.4, 1.2)),
+ sc(("A RUDE", "RICH MAN"), "day", ["Villain 90 t0:laugh"],
+    "A rich man named Nabal had insulted David, after David's men protected his sheep for months.", props=TENTS, cam="push", kw=["INSULTED"]),
+ sc(("SHE", "STEPPED IN"), "dusk", ["Woman 60 t0:kneel", "David 130 f t0:idle"],
+    "Then his wife Abigail rode out with food, bowed down, and said:", [("Woman", "Please, my lord, don't carry this guilt. Let the Lord fight your battles.")], cam="push2", kw=["GUILT"]),
+ sc(("BLESSED", "BE YOU"), "golden", ["David 60 t0:welcome", "Woman 130 f t0:bow"],
+    "David put down his sword:", [("David", "Blessed be the Lord who sent you today, and blessed be your wisdom.")], cam="pull", kw=["WISDOM"]),
+])
+S("ebenezer", "1 Samuel 7", "Ebenezer", "Remember how far God has brought you. If he helped you,", [
+ sc(("THUNDER", "WON THE BATTLE"), "storm", ["Soldier 60 t0:flee w-30@0.8-5", "Villain 120 t0:flee w-20@0.6-5"],
+    "The enemy army was charging, when God thundered so loudly from heaven that they ran in panic.", cam="snap", kw=["THUNDERED"], quake=(0.2, 1.5), flash=[0.3, 1.2]),
+ sc(("THEY WERE", "TERRIFIED"), "day", ["Fisherman 60 t0:cower", "Boy 120 f t0:cower"],
+    "Israel had been afraid. They begged Samuel:", [("Fisherman", "Don't stop crying out to the Lord for us!")], props=TOWN, cam="push", kw=["CRYING"]),
+ sc(("HE", "PRAYED"), "dawn", ["Elder 90 t0:raise"],
+    "Samuel offered a lamb, and cried out to God. And God answered.", props=[("altar", 140)], cam="push2", kw=["ANSWERED"]),
+ sc(("THUS FAR", "THE LORD HELPED"), "golden", ["Elder 90 t0:point_up"],
+    "Samuel set up a stone and named it Ebenezer, saying: | Ebenezer means stone of help.", [("Elder", "Thus far, the Lord has helped us.")], props=[("altar", 140)], cam="pull", kw=["HELPED"]),
+], mood="tense")
+S("psalm23", "Psalm 23", "Shepherd", "The Lord is your shepherd. You will lack nothing. If you believe it,", [
+ sc(("THE MOST", "LOVED POEM"), "night", ["David 90 s1.4 t0:pray", "sheep 140"],
+    "A young shepherd boy, sitting with his sheep under the stars, wrote the most loved poem in history.", props=[("tree", 160)], cam="snap", kw=["SHEPHERD"]),
+ sc(("THE LORD IS", "MY SHEPHERD"), "golden", ["David 90 s1.4 t0:raise", "sheep 140"],
+    "", [("David", "The Lord is my shepherd. I lack nothing.")], props=[("tree", 160)], cam="push", kw=["SHEPHERD"]),
+ sc(("THE DARKEST", "VALLEY"), "dusk", ["David 90 s1.4 t0:look_up", "sheep 140"],
+    "", [("David", "Even though I walk through the darkest valley, I will fear no evil, for you are with me.")], cam="push2", kw=["FEAR"]),
+ sc(("GOODNESS", "WILL FOLLOW ME"), "golden", ["David 90 s1.4 t0:praise", "sheep 140"],
+    "", [("David", "Surely goodness and love will follow me all the days of my life.")], props=[("tree", 160)], cam="pull", kw=["GOODNESS"]),
+], mood="hope")
+S("nineveh", "Jonah 3", "Mercy", "It's never too late to turn back to God. If you believe it,", [
+ sc(("40 DAYS", "AND YOU'RE DONE!"), "day", ["Elder 90 t0:shout"],
+    "A prophet walked into the biggest, most violent city in the world, shouting one message:", [("Elder", "Forty more days, and Nineveh will be destroyed!")], props=TOWN, cam="snap", kw=["FORTY"]),
+ sc(("THE WHOLE CITY", "BELIEVED"), "day", ["Fisherman 50 t0:kneel", "Woman 100 t0:kneel", "Boy 145 f t0:kneel"],
+    "And the people believed God. Everyone, from the greatest to the least, stopped eating and turned from evil.", props=TOWN, cam="push", kw=["BELIEVED"]),
+ sc(("THE KING", "TOOK OFF HIS CROWN"), "palace", ["King 90 t0:kneel"],
+    "Even the king got off his throne, and said:", [("King", "Who knows? God may turn and have mercy on us.")], props=PAL, cam="push2", kw=["MERCY"]),
+ sc(("GOD", "SAW IT"), "golden", ["Woman 60 t0:praise", "Fisherman 120 f t0:praise"],
+    "When God saw them turn from their evil ways, he had compassion, and did not destroy them.", props=TOWN, cam="pull", kw=["COMPASSION"]),
+], mood="hope")
+S("potter", "Jeremiah 18", "Clay", "You're never too broken for God to reshape. If you believe it,", [
+ sc(("THE POT", "BROKE"), "house", ["Elder 90 t0:hide_face"],
+    "God sent Jeremiah to watch a potter at work. Suddenly, the pot in his hands collapsed.", cam="snap", kw=["COLLAPSED"]),
+ sc(("HE DIDN'T", "THROW IT AWAY"), "house", ["Fisherman 90 t0:dig"],
+    "But the potter didn't throw the clay away. He shaped it into a new pot, just the way he wanted.", cam="push", kw=["NEW"]),
+ sc(("LIKE CLAY", "IN HIS HANDS"), "house", ["Elder 90 t0:look_up"],
+    "Then God said:", [("God", "Like clay in the potter's hand, so are you in my hand.")], cam="push2", kw=["CLAY"], flash=[0.3]),
+ sc(("HE CAN", "REMAKE YOU"), "golden", ["Elder 90 t0:praise"],
+    "Your mistakes don't make God give up on you. He can make something beautiful again.", props=TOWN, cam="pull", kw=["BEAUTIFUL"]),
+], mood="hope")
+S("field", "Jeremiah 32", "Hope", "God's promises are worth investing in, even in hard times. If you trust him,", [
+ sc(("HE BOUGHT LAND", "IN A WAR ZONE"), "prison", ["Elder 90 t0:offer"],
+    "The enemy army was surrounding the city. And Jeremiah, sitting in prison, bought a field.", cam="snap", kw=["FIELD"]),
+ sc(("EVERYONE THOUGHT", "HE WAS CRAZY"), "prison", ["Soldier 120 f t0:laugh", "Elder 60 t0:idle"],
+    "Babylon was about to take everything. Land was worthless.", cam="push", kw=["WORTHLESS"]),
+ sc(("GOD", "TOLD HIM TO"), "prison", ["Elder 90 t0:look_up"],
+    "But God had told him:", [("God", "Houses and fields will again be bought in this land.")], cam="push2", kw=["AGAIN"]),
+ sc(("NOTHING IS", "TOO HARD"), "golden", ["Elder 90 t0:pray"],
+    "Jeremiah prayed: | And seventy years later, the people came home.", [("Elder", "Ah, Lord God, nothing is too hard for you.")], props=TOWN, cam="pull", kw=["NOTHING"]),
+], mood="hope")
+S("habakkuk", "Habakkuk 3", "Joy", "Even when nothing goes right, you can still rejoice in God. If you will,", [
+ sc(("EVERYTHING", "FAILED"), "dusk", ["Elder 90 t0:look_up"],
+    "The crops were dead, the trees were empty, and the barns had no animals. And a prophet sang.", props=[("tree", 40)], cam="snap", kw=["SANG"]),
+ sc(("THOUGH THE", "FIG TREE..."), "dusk", ["Elder 90 t0:hands"],
+    "Habakkuk wrote:", [("Elder", "Though the fig tree does not bud, and there are no grapes on the vines,")], props=[("tree", 40)], cam="push", kw=["FIG"]),
+ sc(("YET I WILL", "REJOICE"), "golden", ["Elder 90 t0:raise"],
+    "", [("Elder", "Yet I will rejoice in the Lord! I will be joyful in God my Savior.")], props=[("tree", 40)], cam="push2", kw=["REJOICE"]),
+ sc(("FEET LIKE", "A DEER"), "golden", ["Elder 90 t0:praise"],
+    "", [("Elder", "The Lord is my strength. He makes my feet like the feet of a deer.")], props=[("tree", 40)], cam="pull", kw=["STRENGTH"]),
+], mood="hope")
+S("jabez", "1 Chronicles 4", "Bless", "God loves to answer bold, honest prayers. If you'll pray,", [
+ sc(("HIS NAME", "MEANT PAIN"), "day", ["Woman 90 t0:carry"],
+    "His mother named him Jabez, which means pain, because his birth was so painful.", props=TOWN, cam="snap", kw=["PAIN"]),
+ sc(("A LIFE", "OF PAIN?"), "dusk", ["Shepherd 90 t0:hide_face"],
+    "Imagine growing up with a name like that. But Jabez didn't let it define him.", cam="push", kw=["NAME"]),
+ sc(("BLESS ME,", "LORD"), "night", ["Shepherd 90 t0:kneel"],
+    "He prayed:", [("Shepherd", "Oh that you would bless me, and expand my territory, and keep me from harm!")], cam="push2", kw=["BLESS"]),
+ sc(("GOD", "GRANTED IT"), "golden", ["Shepherd 90 t0:praise"],
+    "And God granted his request. The Bible says Jabez was more honored than his brothers.", props=TOWN, cam="pull", kw=["GRANTED"]),
+], mood="hope")
+S("melchizedek", "Genesis 14", "Bless", "Give God the glory for every victory. If you will,", [
+ sc(("A MYSTERY", "KING"), "golden", ["Priest 90 t0:offer"],
+    "A mysterious king appeared out of nowhere, carrying bread and wine.", props=TENTS, cam="snap", kw=["MYSTERIOUS"]),
+ sc(("ABRAHAM", "WON THE WAR"), "dusk", ["Elder 70 t0:raise", "Soldier 130 f t0:cheer"],
+    "Abraham had just rescued his nephew Lot, beating four kings with only three hundred eighteen men.", props=TENTS, cam="push", kw=["RESCUED"]),
+ sc(("BLESSED", "BE ABRAHAM"), "golden", ["Priest 60 t0:raise", "Elder 130 f t0:kneel"],
+    "The king Melchizedek, priest of God Most High, blessed him:", [("Priest", "Blessed be God Most High, who delivered your enemies into your hand.")], props=TENTS, cam="push2", kw=["BLESSED"]),
+ sc(("A PICTURE", "OF JESUS"), "golden", ["Jesus 90 t0:welcome"],
+    "A king and priest, with bread and wine. Centuries later, the Bible says Jesus is a priest forever, like Melchizedek.", props=OLIVE, cam="pull", kw=["FOREVER"]),
+], mood="hope")
+S("eagles", "Isaiah 40", "Strength", "If you're tired today, wait on the Lord. He will renew your strength. If you need it,", [
+ sc(("EVEN YOUNG MEN", "FALL"), "dusk", ["Soldier 90 t0:kneel"],
+    "Even the strongest young men get tired, stumble, and fall.", cam="snap", kw=["FALL"]),
+ sc(("TIRED", "AND WEAK"), "night", ["Woman 90 t0:hide_face"],
+    "God's people were exhausted, and felt forgotten. But Isaiah said:", [("Elder", "The Lord does not grow tired or weary. He gives strength to the weary.")], props=TOWN, cam="push", kw=["STRENGTH"]),
+ sc(("WINGS LIKE", "EAGLES"), "golden", ["Elder 90 t0:raise"],
+    "", [("Elder", "Those who hope in the Lord will renew their strength. They will soar on wings like eagles.")], cam="push2", kw=["EAGLES"], flash=[0.5]),
+ sc(("RUN AND NOT", "GROW WEARY"), "golden", ["Boy 40 t0:cheer", "Woman 90 t0:praise", "Soldier 140 f t0:cheer"],
+    "", [("Elder", "They will run and not grow weary, they will walk and not be faint.")], props=TOWN, cam="pull", kw=["RUN"]),
+], mood="hope")
